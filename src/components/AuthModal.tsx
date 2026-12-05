@@ -4,7 +4,7 @@ import { GithubIcon } from './SocialIcons';
 import { User } from '../types/community';
 import { CURRENT_USER } from '../data/communitySeedData';
 import { playAudioFeedback } from '../utils/communityUtils';
-import confetti from 'canvas-confetti';
+import { burstConfetti } from '@/lib/confetti';
 
 interface AuthModalProps {
   isOpen: boolean;
@@ -23,7 +23,7 @@ export function AuthModal({ isOpen, onClose, onLoginSuccess }: AuthModalProps) {
   const handleOAuth = (provider: 'github' | 'google') => {
     playAudioFeedback('success');
     try {
-      confetti({ particleCount: 70, spread: 60, origin: { y: 0.7 } });
+      burstConfetti(70);
     } catch {
       // ignore
     }

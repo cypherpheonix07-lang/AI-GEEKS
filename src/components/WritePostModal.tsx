@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { X, Sparkles, Image, Tag, Code, Eye, Send } from 'lucide-react';
 import { Post, User } from '../types/community';
 import { playAudioFeedback } from '../utils/communityUtils';
-import confetti from 'canvas-confetti';
+import { burstConfetti } from '@/lib/confetti';
 
 interface WritePostModalProps {
   isOpen: boolean;
@@ -49,7 +49,7 @@ export function WritePostModal({ isOpen, onClose, currentUser, onPublishPost }: 
     onPublishPost(newPost);
     playAudioFeedback('success');
     try {
-      confetti({ particleCount: 90, spread: 70, origin: { y: 0.6 } });
+      burstConfetti(90);
     } catch {
       // ignore
     }

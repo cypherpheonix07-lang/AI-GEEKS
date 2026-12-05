@@ -34,7 +34,9 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Temporary
+# Temporary & Archives
 scratch/
 .review/
 devfest26-web-main/
+_archive/
+.data/
