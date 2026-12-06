@@ -24,11 +24,11 @@ jobs:
       - name: Install Dependencies
         run: npm install
 
-      - name: Run 32-Check Clone Architecture Verification
-        run: node scripts/verify-clone.mjs
+      - name: Audit Visual Assets & Icons
+        run: node scripts/audit-visual-assets.mjs
 
-      - name: Run Animated SVG & Mermaid README Verification
-        run: node scripts/verify-readme.mjs
+      - name: Verify Hackathon Enterprise Scenarios
+        run: node scripts/verify-17-scenarios.mjs
 
       - name: Run TypeScript Strict Typecheck
         run: npx tsc --noEmit
