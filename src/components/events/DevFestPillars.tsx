@@ -14,7 +14,7 @@ const DEVFEST_PILLARS = [
     icon: Compass,
     title: "Roadshows",
     description:
-      "Catch a DevFest Roadshow near you. A month long celebration hosted across the city.",
+      "Catch an AI Geeks Roadshow near you. A month-long builder celebration hosted across the city.",
     gradient: "from-[#2B6CB0]/30 to-[#163B63]/10",
   },
   {
@@ -60,13 +60,13 @@ export default function DevFestPillars() {
       <div className="mb-12 text-center max-w-2xl mx-auto">
         <div className="inline-flex items-center gap-2 rounded-full bg-[#091B32]/80 px-3.5 py-1 text-[11px] font-mono uppercase tracking-wider text-[#80D8FF] backdrop-blur-md mb-3">
           <Sparkles className="h-3 w-3 text-[#80D8FF]" />
-          <span>DEVFEST PILLARS &amp; COMMUNITY EXPERIENCE</span>
+          <span>AI GEEKS PILLARS &amp; COMMUNITY EXPERIENCE</span>
         </div>
         <h2 className="text-3xl md:text-4xl font-extrabold text-white">
-          About <span className="ag-text-gradient">DevFest.</span>
+          About <span className="ag-text-gradient">AI Geeks.</span>
         </h2>
         <p className="mt-3 text-sm sm:text-base text-slate-300">
-          Get ready to join the biggest tech festival in Tamil Nadu, hosted in partnership with GDG Chennai &amp; AI GEEKS.
+          Join Chennai&apos;s open AI engineering &amp; software builder collective for talks, hackathons, and hands-on workshops.
         </p>
       </div>
 

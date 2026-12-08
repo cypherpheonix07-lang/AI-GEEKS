@@ -129,11 +129,11 @@ const SOCIAL_CHANNEL_METADATA: Record<
     recommendedForNewJoiners: true,
   },
   Discord: {
-    handle: "discord.gg/aigeeks",
+    handle: "discord.gg/wKj9yvRuR",
     joinCategory: "Real-Time Chat",
     badge: "BUILDER VOICE & CODE LABS",
     description:
-      "24/7 technical channels for LLM agents, Next.js 16 debugging, code reviews, and live study rooms.",
+      "Join Discord to meet Chennai builders and share your projects.",
     isRegionalHub: true,
     regionLabel: "Chennai Builder Chat",
     recommendedForNewJoiners: true,
@@ -146,18 +146,18 @@ const SOCIAL_CHANNEL_METADATA: Record<
       "Fork starter kits, workshop repositories, verification scripts, and community web components.",
   },
   LinkedIn: {
-    handle: "linkedin.com/company/aigeeks",
+    handle: "linkedin.com/company/ai-geeks-chennai",
     joinCategory: "Code & Social",
     badge: "CAREER & PARTNER NETWORK",
     description:
-      "Connect with engineering leaders, speakers, hiring partners, and post-meetup highlight recaps.",
+      "Follow on LinkedIn for event announcements and community updates.",
   },
   YouTube: {
-    handle: "youtube.com/@aigeeks",
+    handle: "youtube.com/@ChennaiAIGeeks",
     joinCategory: "Events & Video",
     badge: "KEYNOTE REPLAYS",
     description:
-      "Watch full-length stage recordings, architecture deep dives, and demo day showcases.",
+      "Subscribe on YouTube for upcoming demos, talks, and walkthroughs.",
   },
   X: {
     handle: "@aigeeks_dev",
@@ -167,11 +167,11 @@ const SOCIAL_CHANNEL_METADATA: Record<
       "Follow live meetup threads, speaker announcements, and quick AI engineering tips.",
   },
   Instagram: {
-    handle: "@aigeeks.community",
+    handle: "@ai_geeks_chennai",
     joinCategory: "Code & Social",
     badge: "MEETUP REELS & MOMENTS",
     description:
-      "Behind-the-scenes photos, speaker portraits, and highlights from our Chennai builder gatherings.",
+      "Follow on Instagram for meetup moments.",
   },
   Bluesky: {
     handle: "@aigeeks.bsky.social",

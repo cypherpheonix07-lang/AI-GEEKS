@@ -156,6 +156,7 @@ export interface HackathonProject {
 export interface SocialLinkItem extends NavItem {
   packageOrSource: "npm" | "github" | "social" | "events" | "docs";
   handleLabel: string;
+  description?: string;
 }
 
 export const SITE_CONFIG = {
@@ -1362,15 +1363,17 @@ export const HACKATHON_PROJECTS: HackathonProject[] = [
 export const SOCIAL_LINKS: SocialLinkItem[] = [
   {
     label: "Instagram",
-    href: "https://instagram.com",
+    href: "https://www.instagram.com/ai_geeks_chennai/",
     packageOrSource: "social",
-    handleLabel: "@aigeeks.community",
+    handleLabel: "@ai_geeks_chennai",
+    description: "Follow on Instagram for meetup moments.",
   },
   {
     label: "LinkedIn",
-    href: "https://linkedin.com",
+    href: "https://www.linkedin.com/company/ai-geeks-chennai/",
     packageOrSource: "social",
-    handleLabel: "company/aigeeks",
+    handleLabel: "linkedin.com/company/ai-geeks-chennai",
+    description: "Follow on LinkedIn for event announcements and community updates.",
   },
   {
     label: "WhatsApp",
@@ -1380,9 +1383,10 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
   },
   {
     label: "Discord",
-    href: "https://discord.com",
+    href: "https://discord.gg/wKj9yvRuR",
     packageOrSource: "social",
-    handleLabel: "discord.gg/aigeeks",
+    handleLabel: "discord.gg/wKj9yvRuR",
+    description: "Join Discord to meet Chennai builders and share your projects.",
   },
   {
     label: "X",
@@ -1404,9 +1408,10 @@ export const SOCIAL_LINKS: SocialLinkItem[] = [
   },
   {
     label: "YouTube",
-    href: "https://youtube.com",
+    href: "https://www.youtube.com/@ChennaiAIGeeks",
     packageOrSource: "events",
-    handleLabel: "youtube.com/@aigeeks",
+    handleLabel: "youtube.com/@ChennaiAIGeeks",
+    description: "Subscribe on YouTube for upcoming demos, talks, and walkthroughs.",
   },
   {
     label: "Luma",

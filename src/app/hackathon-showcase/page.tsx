@@ -16,6 +16,9 @@ export default function HackathonShowcasePage() {
         className="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2 h-[420px] w-[900px] rounded-full bg-gradient-to-tr from-[#163B63]/50 via-[#4DA8DA]/20 to-transparent blur-[140px]"
       />
       <div className="relative z-10 mx-auto max-w-7xl">
+        <h1 className="sr-only">
+          24-Hour Pure-Software Hackathon Showcase — {SITE_CONFIG.name}
+        </h1>
         <HackathonLeaderboard />
       </div>
     </div>

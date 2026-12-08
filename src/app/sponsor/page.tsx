@@ -302,10 +302,12 @@ export default function SponsorAndSpeakPage() {
                   </h3>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                     <div>
-                      <label className="block font-mono text-xs uppercase text-slate-300 mb-2">
+                      <label htmlFor="speaker-full-name" className="block font-mono text-xs uppercase text-slate-300 mb-2">
                         Full Name *
                       </label>
                       <input
+                        id="speaker-full-name"
+                        name="speakerFullName"
                         type="text"
                         required
                         value={speakerForm.fullName}
@@ -318,10 +320,12 @@ export default function SponsorAndSpeakPage() {
                     </div>
 
                     <div>
-                      <label className="block font-mono text-xs uppercase text-slate-300 mb-2">
+                      <label htmlFor="speaker-email" className="block font-mono text-xs uppercase text-slate-300 mb-2">
                         Email Address *
                       </label>
                       <input
+                        id="speaker-email"
+                        name="speakerEmail"
                         type="email"
                         required
                         value={speakerForm.email}
@@ -334,10 +338,12 @@ export default function SponsorAndSpeakPage() {
                     </div>
 
                     <div>
-                      <label className="block font-mono text-xs uppercase text-slate-300 mb-2">
+                      <label htmlFor="speaker-role-company" className="block font-mono text-xs uppercase text-slate-300 mb-2">
                         Current Role &amp; Company / Organization *
                       </label>
                       <input
+                        id="speaker-role-company"
+                        name="speakerRoleAndCompany"
                         type="text"
                         required
                         value={speakerForm.roleAndCompany}
@@ -353,10 +359,12 @@ export default function SponsorAndSpeakPage() {
                     </div>
 
                     <div>
-                      <label className="block font-mono text-xs uppercase text-slate-300 mb-2">
+                      <label htmlFor="speaker-city-phone" className="block font-mono text-xs uppercase text-slate-300 mb-2">
                         City &amp; WhatsApp / Phone Number *
                       </label>
                       <input
+                        id="speaker-city-phone"
+                        name="speakerPhoneOrCity"
                         type="text"
                         required
                         value={speakerForm.phoneOrCity}
@@ -383,11 +391,13 @@ export default function SponsorAndSpeakPage() {
                   </h3>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
                     <div>
-                      <label className="flex items-center gap-1.5 font-mono text-xs uppercase text-slate-300 mb-2">
+                      <label htmlFor="speaker-portfolio-url" className="flex items-center gap-1.5 font-mono text-xs uppercase text-slate-300 mb-2">
                         <Globe className="h-3.5 w-3.5 text-[#80D8FF]" />
                         <span>Portfolio / Personal Website *</span>
                       </label>
                       <input
+                        id="speaker-portfolio-url"
+                        name="speakerPortfolioUrl"
                         type="url"
                         required
                         value={speakerForm.portfolioUrl}
@@ -403,11 +413,13 @@ export default function SponsorAndSpeakPage() {
                     </div>
 
                     <div>
-                      <label className="flex items-center gap-1.5 font-mono text-xs uppercase text-slate-300 mb-2">
+                      <label htmlFor="speaker-github-url" className="flex items-center gap-1.5 font-mono text-xs uppercase text-slate-300 mb-2">
                         <Github className="h-3.5 w-3.5 text-[#C4EEFF]" />
                         <span>GitHub Profile URL *</span>
                       </label>
                       <input
+                        id="speaker-github-url"
+                        name="speakerGithubUrl"
                         type="url"
                         required
                         value={speakerForm.githubUrl}
@@ -423,11 +435,13 @@ export default function SponsorAndSpeakPage() {
                     </div>
 
                     <div>
-                      <label className="flex items-center gap-1.5 font-mono text-xs uppercase text-slate-300 mb-2">
+                      <label htmlFor="speaker-linkedin-url" className="flex items-center gap-1.5 font-mono text-xs uppercase text-slate-300 mb-2">
                         <Linkedin className="h-3.5 w-3.5 text-[#80D8FF]" />
                         <span>LinkedIn Profile URL *</span>
                       </label>
                       <input
+                        id="speaker-linkedin-url"
+                        name="speakerLinkedinUrl"
                         type="url"
                         required
                         value={speakerForm.linkedinUrl}
@@ -455,10 +469,12 @@ export default function SponsorAndSpeakPage() {
 
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mb-5">
                     <div>
-                      <label className="block font-mono text-xs uppercase text-slate-300 mb-2">
+                      <label htmlFor="speaker-talk-format" className="block font-mono text-xs uppercase text-slate-300 mb-2">
                         Session Format *
                       </label>
                       <select
+                        id="speaker-talk-format"
+                        name="speakerTalkFormat"
                         value={speakerForm.talkFormat}
                         onChange={(e) =>
                           setSpeakerForm({
@@ -481,10 +497,12 @@ export default function SponsorAndSpeakPage() {
                     </div>
 
                     <div>
-                      <label className="block font-mono text-xs uppercase text-slate-300 mb-2">
+                      <label htmlFor="speaker-track-category" className="block font-mono text-xs uppercase text-slate-300 mb-2">
                         Primary Technical Track *
                       </label>
                       <select
+                        id="speaker-track-category"
+                        name="speakerTrackCategory"
                         value={speakerForm.trackCategory}
                         onChange={(e) =>
                           setSpeakerForm({
@@ -510,10 +528,12 @@ export default function SponsorAndSpeakPage() {
                     </div>
 
                     <div>
-                      <label className="block font-mono text-xs uppercase text-slate-300 mb-2">
+                      <label htmlFor="speaker-audience-level" className="block font-mono text-xs uppercase text-slate-300 mb-2">
                         Target Audience Depth *
                       </label>
                       <select
+                        id="speaker-audience-level"
+                        name="speakerAudienceLevel"
                         value={speakerForm.audienceLevel}
                         onChange={(e) =>
                           setSpeakerForm({
@@ -536,10 +556,12 @@ export default function SponsorAndSpeakPage() {
 
                   <div className="space-y-5">
                     <div>
-                      <label className="block font-mono text-xs uppercase text-slate-300 mb-2">
+                      <label htmlFor="speaker-talk-title" className="block font-mono text-xs uppercase text-slate-300 mb-2">
                         Proposed Talk Title *
                       </label>
                       <input
+                        id="speaker-talk-title"
+                        name="speakerTalkTitle"
                         type="text"
                         required
                         value={speakerForm.talkTitle}
@@ -556,10 +578,12 @@ export default function SponsorAndSpeakPage() {
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                       <div>
-                        <label className="block font-mono text-xs uppercase text-slate-300 mb-2">
+                        <label htmlFor="speaker-abstract" className="block font-mono text-xs uppercase text-slate-300 mb-2">
                           Session Abstract &amp; Live Demo Breakdown *
                         </label>
                         <textarea
+                          id="speaker-abstract"
+                          name="speakerAbstract"
                           rows={4}
                           required
                           value={speakerForm.abstract}
@@ -575,10 +599,12 @@ export default function SponsorAndSpeakPage() {
                       </div>
 
                       <div>
-                        <label className="block font-mono text-xs uppercase text-slate-300 mb-2">
+                        <label htmlFor="speaker-key-takeaways" className="block font-mono text-xs uppercase text-slate-300 mb-2">
                           3 Key Takeaways for Builders *
                         </label>
                         <textarea
+                          id="speaker-key-takeaways"
+                          name="speakerKeyTakeaways"
                           rows={4}
                           required
                           value={speakerForm.keyTakeaways}
@@ -596,11 +622,13 @@ export default function SponsorAndSpeakPage() {
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                       <div>
-                        <label className="flex items-center gap-1.5 font-mono text-xs uppercase text-slate-300 mb-2">
+                        <label htmlFor="speaker-slides-repo" className="flex items-center gap-1.5 font-mono text-xs uppercase text-slate-300 mb-2">
                           <Presentation className="h-3.5 w-3.5 text-[#80D8FF]" />
                           <span>Draft Slides / Demo GitHub Repo URL (Optional)</span>
                         </label>
                         <input
+                          id="speaker-slides-repo"
+                          name="speakerSlidesOrRepoUrl"
                           type="url"
                           value={speakerForm.slidesOrRepoUrl}
                           onChange={(e) =>
@@ -615,10 +643,12 @@ export default function SponsorAndSpeakPage() {
                       </div>
 
                       <div>
-                        <label className="block font-mono text-xs uppercase text-slate-300 mb-2">
+                        <label htmlFor="speaker-av-notes" className="block font-mono text-xs uppercase text-slate-300 mb-2">
                           AV Setup / Preferred Meetup Month
                         </label>
                         <input
+                          id="speaker-av-notes"
+                          name="speakerAvNotes"
                           type="text"
                           value={speakerForm.avOrSpecialNotes}
                           onChange={(e) =>
@@ -633,8 +663,10 @@ export default function SponsorAndSpeakPage() {
                       </div>
                     </div>
 
-                    <label className="flex items-center gap-3 cursor-pointer rounded-2xl bg-[#051020]/70 p-4">
+                    <label htmlFor="speaker-first-time" className="flex items-center gap-3 cursor-pointer rounded-2xl bg-[#051020]/70 p-4">
                       <input
+                        id="speaker-first-time"
+                        name="speakerFirstTime"
                         type="checkbox"
                         checked={speakerForm.firstTimeSpeaker}
                         onChange={(e) =>
@@ -703,18 +735,27 @@ export default function SponsorAndSpeakPage() {
               ) : (
                 <form onSubmit={handleSponsorInquirySubmit} className="mt-6 space-y-4">
                   <input
+                    id="sponsor-company-name"
+                    name="sponsorCompany"
+                    aria-label="Company or Organization Name"
                     type="text"
                     required
                     placeholder="Company / Organization Name"
                     className="ag-input-metallic w-full rounded-xl px-4 py-3 text-sm"
                   />
                   <input
+                    id="sponsor-work-email"
+                    name="sponsorEmail"
+                    aria-label="Work Email"
                     type="email"
                     required
                     placeholder="Work Email"
                     className="ag-input-metallic w-full rounded-xl px-4 py-3 text-sm"
                   />
                   <textarea
+                    id="sponsor-goals"
+                    name="sponsorGoals"
+                    aria-label="Hiring, DevRel, or venue hosting goals"
                     rows={3}
                     required
                     placeholder="Tell us about your hiring, DevRel, or venue hosting goals..."

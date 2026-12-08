@@ -255,8 +255,10 @@ export function DevFestBadgeStudio() {
         {/* Controls */}
         <div className="lg:col-span-6 space-y-5">
           <div>
-            <label className="text-xs font-mono text-slate-400 block mb-1">MEMBER FULL NAME</label>
+            <label htmlFor="badge-full-name" className="text-xs font-mono text-slate-400 block mb-1">MEMBER FULL NAME</label>
             <input 
+              id="badge-full-name"
+              name="badgeFullName"
               type="text" 
               value={badgeName} 
               onChange={(e) => setBadgeName(e.target.value)}
@@ -265,8 +267,10 @@ export function DevFestBadgeStudio() {
           </div>
 
           <div>
-            <label className="text-xs font-mono text-slate-400 block mb-1">ROLE / TITLE</label>
+            <label htmlFor="badge-role-title" className="text-xs font-mono text-slate-400 block mb-1">ROLE / TITLE</label>
             <input 
+              id="badge-role-title"
+              name="badgeRoleTitle"
               type="text" 
               value={badgeRole} 
               onChange={(e) => setBadgeRole(e.target.value)}
@@ -275,8 +279,10 @@ export function DevFestBadgeStudio() {
           </div>
 
           <div>
-            <label className="text-xs font-mono text-slate-400 block mb-1">COMMUNITY HANDLE (@)</label>
+            <label htmlFor="badge-community-handle" className="text-xs font-mono text-slate-400 block mb-1">COMMUNITY HANDLE (@)</label>
             <input 
+              id="badge-community-handle"
+              name="badgeCommunityHandle"
               type="text" 
               value={badgeHandle} 
               onChange={(e) => setBadgeHandle(e.target.value)}
@@ -285,7 +291,7 @@ export function DevFestBadgeStudio() {
           </div>
 
           <div>
-            <label className="text-xs font-mono text-slate-400 block mb-1.5">BADGE THEME ACCENT</label>
+            <span className="text-xs font-mono text-slate-400 block mb-1.5">BADGE THEME ACCENT</span>
             <div className="grid grid-cols-4 gap-2">
               {[
                 { id: 'violet', label: 'Violet', bg: 'bg-violet-600' },
@@ -309,7 +315,7 @@ export function DevFestBadgeStudio() {
           </div>
 
           <div>
-            <label className="text-xs font-mono text-slate-400 block mb-1.5">BADGE TIER</label>
+            <span className="text-xs font-mono text-slate-400 block mb-1.5">BADGE TIER</span>
             <div className="grid grid-cols-4 gap-2">
               {(['BUILDER', 'SPEAKER', 'RESEARCHER', 'VIP'] as const).map(bt => (
                 <button

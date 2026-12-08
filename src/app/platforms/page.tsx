@@ -211,6 +211,9 @@ export default function PlatformsPage() {
             <div className="relative w-full md:w-72">
               <Search className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[#80D8FF]" />
               <input
+                id="platforms-search"
+                name="platformSearch"
+                aria-label="Search platforms or tags"
                 type="text"
                 placeholder="Search platforms or tags..."
                 value={searchQuery}

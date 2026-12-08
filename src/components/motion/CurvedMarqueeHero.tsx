@@ -60,8 +60,8 @@ const CHENNAI_TAMIL = "சென்னை";
 /** Shaped word stored as one PUA glyph — see scripts/build-tamil-typeface.mjs. */
 const TAMIL_TYPEFACE = "/fonts/noto-sans-tamil-chennai.typeface.json";
 const TAMIL_GLYPH = "\uE000";
-/** Google red on the “ai” of Chennai (matches --red). */
-const GOOGLE_RED = 0xea4335;
+/** Electric sky-cyan highlight on the “ai” of Chennai (AI GEEKS brand accent). */
+const AI_CYAN = 0x80d8ff;
 
 /** Max forward "coin flip" tilt (about the horizontal axis) as the hero scrolls out. */
 const SCROLL_FLIP_RAD = (65 * Math.PI) / 180;
@@ -597,11 +597,11 @@ export function CurvedMarqueeHero({ photos, paused = false }: { photos: ArchiveP
         }
         if (!aiMat) {
           aiMat = new T.MeshStandardMaterial({
-            color: GOOGLE_RED,
-            roughness: 0.28,
-            metalness: 0.18,
-            emissive: GOOGLE_RED,
-            emissiveIntensity: reduceMotion ? 0 : 0.4,
+            color: AI_CYAN,
+            roughness: 0.25,
+            metalness: 0.22,
+            emissive: AI_CYAN,
+            emissiveIntensity: reduceMotion ? 0 : 0.45,
           });
         }
 

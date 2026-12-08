@@ -15,7 +15,7 @@ export function CommunityHackathonBridge() {
       className="relative z-10 mx-auto max-w-6xl px-4 py-20 sm:px-8"
       aria-labelledby="community-platform-heading"
     >
-      <div className="rounded-3xl border border-paper/10 bg-surface p-6 sm:p-10">
+      <div className="glass-panel relative overflow-hidden rounded-3xl p-6 sm:p-10">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <Eyebrow dotColor="blue">Live Community Platform</Eyebrow>
@@ -45,7 +45,7 @@ export function CommunityHackathonBridge() {
           {COMMUNITY_STATS.slice(0, 4).map((stat) => (
             <div
               key={stat.label}
-              className="rounded-2xl border border-paper/10 bg-surface-raised p-4"
+              className="rounded-2xl bg-[#051020]/85 p-4 shadow-[inset_0_1px_0_rgba(196,238,255,0.12)]"
             >
               <div className="text-2xl font-bold tracking-tight text-blue-pastel sm:text-3xl">
                 {stat.value}
@@ -59,7 +59,7 @@ export function CommunityHackathonBridge() {
 
         {/* Active buildathon + Luma calendar events */}
         <div className="mt-8 grid gap-6 lg:grid-cols-12">
-          <div className="flex flex-col justify-between rounded-2xl border border-paper/10 bg-surface-raised p-6 lg:col-span-5">
+          <div className="flex flex-col justify-between rounded-2xl bg-[#051020]/85 p-6 shadow-[inset_0_1px_0_rgba(196,238,255,0.12)] lg:col-span-5">
             <div>
               <span className="inline-flex items-center gap-2 rounded-full border border-blue/30 bg-blue/10 px-3 py-1 font-mono text-[11px] uppercase tracking-wider text-blue-pastel">
                 Featured Build Sprint
@@ -99,7 +99,7 @@ export function CommunityHackathonBridge() {
               <Link
                 key={ev.id}
                 href="/events"
-                className="group flex flex-col justify-between rounded-2xl border border-paper/10 bg-surface-raised p-4 transition hover:border-paper/30"
+                className="group flex flex-col justify-between rounded-2xl bg-[#051020]/85 p-4 shadow-[inset_0_1px_0_rgba(196,238,255,0.12)] transition hover:bg-[#091B32]"
               >
                 <div>
                   <span className="font-mono text-[11px] uppercase tracking-wider text-paper/55">

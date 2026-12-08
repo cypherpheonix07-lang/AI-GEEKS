@@ -30,6 +30,11 @@ const ShowMoodSection = dynamic(() =>
 const SeeYouThereSection = dynamic(() =>
   import("./SeeYouThereSection").then((m) => ({ default: m.SeeYouThereSection })),
 );
+const MascotShowcaseSection = dynamic(() =>
+  import("@/components/mascot/MascotShowcaseSection").then((m) => ({
+    default: m.MascotShowcaseSection,
+  })),
+);
 
 export function HomeBody({
   brandShapes,
@@ -67,6 +72,10 @@ export function HomeBody({
 
         <div data-scroll-cue-section>
           <ShowMoodSection />
+        </div>
+
+        <div data-scroll-cue-section>
+          <MascotShowcaseSection />
         </div>
 
         <div data-scroll-cue-section>

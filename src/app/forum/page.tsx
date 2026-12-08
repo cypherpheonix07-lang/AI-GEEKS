@@ -266,11 +266,13 @@ export default function ForumPage() {
 
               {/* Post Reply Form */}
               <form onSubmit={handleAddReply} className="mt-8 pt-6">
-                <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-2">
+                <label htmlFor="forum-reply-input" className="block font-mono text-xs uppercase text-[#80D8FF] mb-2">
                   Contribute an Answer
                 </label>
                 <div className="flex gap-3">
                   <input
+                    id="forum-reply-input"
+                    name="replyText"
                     type="text"
                     value={replyText}
                     onChange={(e) => setReplyText(e.target.value)}
@@ -302,10 +304,12 @@ export default function ForumPage() {
               </h3>
 
               <div>
-                <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-2">
+                <label htmlFor="forum-thread-category" className="block font-mono text-xs uppercase text-[#80D8FF] mb-2">
                   Topic Category
                 </label>
                 <select
+                  id="forum-thread-category"
+                  name="threadCategory"
                   value={newCategory}
                   onChange={(e) =>
                     setNewCategory(e.target.value as ForumThread["category"])
@@ -320,10 +324,12 @@ export default function ForumPage() {
               </div>
 
               <div>
-                <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-2">
+                <label htmlFor="forum-thread-title" className="block font-mono text-xs uppercase text-[#80D8FF] mb-2">
                   Question or Discussion Title
                 </label>
                 <input
+                  id="forum-thread-title"
+                  name="threadTitle"
                   type="text"
                   required
                   value={newTitle}
@@ -334,10 +340,12 @@ export default function ForumPage() {
               </div>
 
               <div>
-                <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-2">
+                <label htmlFor="forum-thread-summary" className="block font-mono text-xs uppercase text-[#80D8FF] mb-2">
                   Technical Context &amp; Details
                 </label>
                 <textarea
+                  id="forum-thread-summary"
+                  name="threadSummary"
                   rows={4}
                   required
                   value={newSummary}

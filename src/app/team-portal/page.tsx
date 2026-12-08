@@ -238,10 +238,12 @@ export default function TeamPortalPage() {
             {/* Active Team & Participant Role Controls */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
               <div className="rounded-2xl bg-[#051020] p-3">
-                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#80D8FF] mb-1">
+                <label htmlFor="portal-active-team" className="block font-mono text-[10px] uppercase tracking-wider text-[#80D8FF] mb-1">
                   Active Team Workspace
                 </label>
                 <select
+                  id="portal-active-team"
+                  name="activeTeamId"
                   value={activeTeamId}
                   onChange={(e) => {
                     setActiveTeamId(e.target.value);
@@ -258,10 +260,12 @@ export default function TeamPortalPage() {
               </div>
 
               <div className="rounded-2xl bg-[#051020] p-3">
-                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#C4EEFF] mb-1">
+                <label htmlFor="portal-session-role" className="block font-mono text-[10px] uppercase tracking-wider text-[#C4EEFF] mb-1">
                   Participant Session Role
                 </label>
                 <select
+                  id="portal-session-role"
+                  name="participantRole"
                   value={participantRole}
                   onChange={(e) =>
                     setParticipantRole(
@@ -585,6 +589,9 @@ export default function TeamPortalPage() {
               <div className="relative w-64">
                 <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[#80D8FF]" />
                 <input
+                  id="portal-problem-search"
+                  name="problemSearch"
+                  aria-label="Search problem statements by code, title, or domain"
                   type="text"
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
@@ -594,6 +601,9 @@ export default function TeamPortalPage() {
               </div>
 
               <select
+                id="portal-domain-filter"
+                name="domainFilter"
+                aria-label="Filter problem statements by technical domain"
                 value={domainFilter}
                 onChange={(e) => setDomainFilter(e.target.value)}
                 className="ag-input-metallic rounded-xl px-3.5 py-2 text-xs"

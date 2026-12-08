@@ -111,7 +111,7 @@ export const PhosphorIcons = {
 // ============================================================================
 
 export const FOOTER_SOCIALS_COL_1 = [
-  { name: "Instagram", url: "https://instagram.com/chennaireact", icon: InstagramIcon },
+  { name: "Instagram", url: "https://www.instagram.com/ai_geeks_chennai/", icon: InstagramIcon },
   { name: "WhatsApp", url: "https://chat.whatsapp.com/GVVDcSrckq2FTBXtKBwVbd?mode=r_c", icon: WhatsappIcon },
   { name: "X", url: "https://x.com/chennaireact", icon: XIcon },
   { name: "Bluesky", url: "https://bsky.app/profile/chennaireact.bsky.social", icon: BlueskyIcon },
@@ -119,10 +119,10 @@ export const FOOTER_SOCIALS_COL_1 = [
 ];
 
 export const FOOTER_SOCIALS_COL_2 = [
-  { name: "LinkedIn", url: "https://www.linkedin.com/company/chennaireact/", icon: LinkedinIcon },
-  { name: "Discord", url: "https://bit.ly/chennaireactjs", icon: DiscordIcon },
+  { name: "LinkedIn", url: "https://www.linkedin.com/company/ai-geeks-chennai/", icon: LinkedinIcon },
+  { name: "Discord", url: "https://discord.gg/wKj9yvRuR", icon: DiscordIcon },
   { name: "GitHub", url: "https://github.com/chennaireact", icon: GithubIcon },
-  { name: "YouTube", url: "https://www.youtube.com/@ChennaiReactJS", icon: YoutubeIcon },
+  { name: "YouTube", url: "https://www.youtube.com/@ChennaiAIGeeks", icon: YoutubeIcon },
   { name: "react.dev", url: "https://react.dev/community/meetups#india", icon: ReactDevIcon },
 ];
 

@@ -233,10 +233,12 @@ export default function SettingsPage() {
 
             <form onSubmit={handleGrantAccess} className="space-y-4">
               <div>
-                <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+                <label htmlFor="settings-member-select" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                   Core Team Identity
                 </label>
                 <select
+                  id="settings-member-select"
+                  name="selectedMemberId"
                   value={selectedMemberId}
                   onChange={(e) => handleMemberChange(e.target.value)}
                   className="ag-input-metallic w-full rounded-xl px-4 py-3 text-xs font-bold text-[#C4EEFF]"
@@ -250,10 +252,12 @@ export default function SettingsPage() {
               </div>
 
               <div>
-                <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+                <label htmlFor="settings-rbac-role-select" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                   Assigned RBAC Permission Role
                 </label>
                 <select
+                  id="settings-rbac-role-select"
+                  name="selectedRbacRole"
                   value={selectedRbacRole}
                   onChange={(e) => setSelectedRbacRole(e.target.value as RBACRole)}
                   className="ag-input-metallic w-full rounded-xl px-4 py-3 text-xs font-bold text-white"
@@ -359,6 +363,8 @@ export default function SettingsPage() {
                     <p className="text-xs text-slate-300 mt-0.5">{item.desc}</p>
                   </div>
                   <input
+                    id={`settings-policy-${item.key}`}
+                    name={`policy-${item.key}`}
                     type="checkbox"
                     checked={item.checked}
                     onChange={(e) =>

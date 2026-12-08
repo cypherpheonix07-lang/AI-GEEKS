@@ -622,10 +622,12 @@ export default function AdminHackathonsConsole({
             className="space-y-4"
           >
             <div>
-              <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+              <label htmlFor="admin-rbac-member" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                 Core Team Member
               </label>
               <select
+                id="admin-rbac-member"
+                name="rbacGateMemberId"
                 value={rbacGateMemberId}
                 onChange={(e) => setRbacGateMemberId(e.target.value)}
                 className="ag-input-metallic w-full rounded-xl px-4 py-3 text-xs font-bold text-[#C4EEFF]"
@@ -639,10 +641,12 @@ export default function AdminHackathonsConsole({
             </div>
 
             <div>
-              <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+              <label htmlFor="admin-rbac-role" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                 RBAC Role
               </label>
               <select
+                id="admin-rbac-role"
+                name="rbacGateRole"
                 value={rbacGateRole}
                 onChange={(e) => setRbacGateRole(e.target.value as RBACRole)}
                 className="ag-input-metallic w-full rounded-xl px-4 py-3 text-xs font-bold text-white"
@@ -729,10 +733,12 @@ export default function AdminHackathonsConsole({
               </button>
 
               <div className="rounded-2xl bg-[#051020] p-3">
-                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#80D8FF] mb-1">
+                <label htmlFor="admin-console-active-role" className="block font-mono text-[10px] uppercase tracking-wider text-[#80D8FF] mb-1">
                   Active RBAC Session Role
                 </label>
                 <select
+                  id="admin-console-active-role"
+                  name="activeRole"
                   value={activeRole}
                   onChange={(e) => setActiveRole(e.target.value as RBACRole)}
                   className="ag-input-metallic rounded-xl px-3 py-2 text-xs font-bold text-[#C4EEFF]"
@@ -935,6 +941,9 @@ export default function AdminHackathonsConsole({
                 <div className="relative">
                   <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[#80D8FF]" />
                   <input
+                    id="admin-problem-filter"
+                    name="problemFilterQuery"
+                    aria-label="Filter by Problem ID, title, or domain"
                     type="text"
                     value={problemFilterQuery}
                     onChange={(e) => setProblemFilterQuery(e.target.value)}

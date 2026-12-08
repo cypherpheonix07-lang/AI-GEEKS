@@ -33,36 +33,26 @@ type SvgLoaderCtor = typeof import("three/addons/loaders/SVGLoader.js").SVGLoade
 const SHAPE_BASE = "/brand-shapes/";
 /** viewBox heights, used to give each shape a proportional extrude depth. */
 const VIEWBOX_H: Record<string, number> = {
-  "left_bracket.svg": 304,
-  "right_bracket.svg": 304,
+  "angle.svg": 304,
+  "double_slash.svg": 304,
 };
 
 /**
- * Brand palette every shape cycles through, wrapped so the loop is seamless.
- * Held as raw hex because THREE.Color instances can only be built once the
- * library has been dynamically imported — module scope runs before that.
+ * AI GEEKS metallic sky-blue palette cycled smoothly on scroll.
  */
-const PALETTE_HEX = [0x4285f4, 0xea4335, 0xf9ab00, 0x34a853];
+const PALETTE_HEX = [0x163b63, 0x2b6cb0, 0x4da8da, 0x80d8ff];
 const PALETTE_STOPS_HEX = [...PALETTE_HEX, PALETTE_HEX[0]];
 
-/** Target on-screen height of a bracket, in world units — kept small. */
-const BRACKET_HEIGHT = 1.4;
+/** Target on-screen height of floating geometric shapes, in world units. */
+const BRACKET_HEIGHT = 1.25;
 
-/*
- * Footer settle target. As the page bottom is reached the two brackets ease
- * onto the slots the wordmark's brackets occupy in brand-assets/devfest-logo.svg,
- * framing the footer logo (which renders the bracket-less wo variant, viewBox
- * 1370×531, via id="footer-logo"). All values are in that wo-viewBox space:
- * the wo lockup is the full logo shifted left by 257.6, so a full-logo x maps
- * to wo-x = x − 257.6.
- */
 const WO_VBW = 1370; // wo-brackets logo viewBox width
-const SETTLE_LEFT_CX = -169.25; // left bracket centre  (full 88.35 − 257.6)
-const SETTLE_RIGHT_CX = 1537.8; // right bracket centre (full 1795.4 − 257.6)
-const SETTLE_CY = 265.15; // bracket vertical centre
-const SETTLE_BRACKET_H = 530.3; // bracket height (spans the whole lockup)
-/** Brackets are the brand gold once settled, like the logo. */
-const SETTLE_COLOR_HEX = 0xf9ab00;
+const SETTLE_LEFT_CX = -240;
+const SETTLE_RIGHT_CX = 1610;
+const SETTLE_CY = 265.15;
+const SETTLE_BRACKET_H = 380;
+/** Accent shapes settle to AI GEEKS metallic sky blue. */
+const SETTLE_COLOR_HEX = 0x4da8da;
 
 type BracketConfig = {
   file: string;
@@ -79,8 +69,8 @@ type BracketConfig = {
 };
 
 const BRACKETS: BracketConfig[] = [
-  { file: "left_bracket.svg", side: -1, seed: 0, colorOffset: 0, baseAngle: Math.PI, spinDir: 1 },
-  { file: "right_bracket.svg", side: 1, seed: 4.7, colorOffset: 0.5, baseAngle: 0, spinDir: -1 },
+  { file: "angle.svg", side: -1, seed: 0, colorOffset: 0, baseAngle: Math.PI, spinDir: 1 },
+  { file: "double_slash.svg", side: 1, seed: 4.7, colorOffset: 0.5, baseAngle: 0, spinDir: -1 },
 ];
 
 /** Revolutions the pair make around the centre across the whole page. */

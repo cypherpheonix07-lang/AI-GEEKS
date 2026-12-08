@@ -121,6 +121,9 @@ export default function PastSpeakersPage() {
           <div className="relative w-full md:w-80">
             <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[#80D8FF]" />
             <input
+              id="past-speakers-search"
+              name="speakerSearch"
+              aria-label="Search speaker, role, or company"
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}

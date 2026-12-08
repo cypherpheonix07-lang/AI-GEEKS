@@ -96,7 +96,7 @@ export default function SocialsPage() {
                     {link.label}
                   </h4>
                   <p className="text-xs text-slate-400">
-                    Connect on {link.label}
+                    {link.description ?? `Connect on ${link.label}`}
                   </p>
                 </div>
               </div>

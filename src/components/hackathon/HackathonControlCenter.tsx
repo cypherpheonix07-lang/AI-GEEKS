@@ -446,10 +446,12 @@ export default function HackathonControlCenter() {
             {/* Event Switcher & Role Simulator */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0">
               <div>
-                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#80D8FF] mb-1">
+                <label htmlFor="hc-hackathon-scope" className="block font-mono text-[10px] uppercase tracking-wider text-[#80D8FF] mb-1">
                   Active Hackathon Scope
                 </label>
                 <select
+                  id="hc-hackathon-scope"
+                  name="activeHackathonId"
                   value={activeHackathonId}
                   onChange={(e) => setActiveHackathonId(e.target.value)}
                   className="ag-input-metallic rounded-xl px-3.5 py-2.5 text-xs font-semibold"
@@ -463,10 +465,12 @@ export default function HackathonControlCenter() {
               </div>
 
               <div>
-                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#C4EEFF] mb-1">
+                <label htmlFor="hc-rbac-role" className="block font-mono text-[10px] uppercase tracking-wider text-[#C4EEFF] mb-1">
                   Active RBAC Session Role
                 </label>
                 <select
+                  id="hc-rbac-role"
+                  name="currentRole"
                   value={currentRole}
                   onChange={(e) => setCurrentRole(e.target.value as UserRole)}
                   className="ag-input-metallic rounded-xl px-3.5 py-2.5 text-xs font-bold text-[#C4EEFF]"
@@ -848,6 +852,9 @@ export default function HackathonControlCenter() {
                 <div className="relative w-64">
                   <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 h-4 w-4 text-[#80D8FF]" />
                   <input
+                    id="hc-problem-search"
+                    name="problemSearch"
+                    aria-label="Search problem statements by code, title, or domain"
                     type="text"
                     value={problemSearch}
                     onChange={(e) => setProblemSearch(e.target.value)}
@@ -857,6 +864,9 @@ export default function HackathonControlCenter() {
                 </div>
 
                 <select
+                  id="hc-problem-category"
+                  name="problemCategoryFilter"
+                  aria-label="Filter problem statements by category"
                   value={problemCategoryFilter}
                   onChange={(e) => setProblemCategoryFilter(e.target.value)}
                   className="ag-input-metallic rounded-xl px-3.5 py-2 text-xs"
@@ -876,10 +886,12 @@ export default function HackathonControlCenter() {
               </div>
 
               <div className="flex items-center gap-3">
-                <span className="font-mono text-xs text-[#80D8FF]">
+                <label htmlFor="hc-acting-team" className="font-mono text-xs text-[#80D8FF]">
                   Select Problem As Team:
-                </span>
+                </label>
                 <select
+                  id="hc-acting-team"
+                  name="actingTeamId"
                   value={actingTeamId}
                   onChange={(e) => setActingTeamId(e.target.value)}
                   className="ag-input-metallic rounded-xl px-3.5 py-2 text-xs font-bold text-[#C4EEFF]"
@@ -1047,6 +1059,9 @@ export default function HackathonControlCenter() {
 
             <div className="flex flex-wrap gap-2.5">
               <input
+                id="hc-team-search"
+                name="teamSearch"
+                aria-label="Filter teams by ID, name, leader, or PS code"
                 type="text"
                 value={teamSearch}
                 onChange={(e) => setTeamSearch(e.target.value)}
@@ -1054,6 +1069,9 @@ export default function HackathonControlCenter() {
                 className="ag-input-metallic rounded-xl px-3.5 py-2 text-xs w-64"
               />
               <select
+                id="hc-reg-status-filter"
+                name="regStatusFilter"
+                aria-label="Filter teams by registration status"
                 value={regStatusFilter}
                 onChange={(e) => setRegStatusFilter(e.target.value)}
                 className="ag-input-metallic rounded-xl px-3 py-2 text-xs"
@@ -1064,6 +1082,9 @@ export default function HackathonControlCenter() {
                 <option value="Rejected">Rejected</option>
               </select>
               <select
+                id="hc-dev-status-filter"
+                name="devStatusFilter"
+                aria-label="Filter teams by development stage"
                 value={devStatusFilter}
                 onChange={(e) => setDevStatusFilter(e.target.value)}
                 className="ag-input-metallic rounded-xl px-3 py-2 text-xs"

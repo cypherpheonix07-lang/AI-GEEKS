@@ -73,7 +73,7 @@ export function SeeYouThereSection() {
         gsap.set(mask, { position: "relative", paddingBottom: "0.2em" });
         const cover = document.createElement("span");
         cover.setAttribute("aria-hidden", "true");
-        cover.className = "pointer-events-none absolute inset-0 bg-yellow";
+        cover.className = "pointer-events-none absolute inset-0 bg-[#4DA8DA]";
         mask.appendChild(cover);
         return cover;
       });

@@ -416,10 +416,12 @@ export default function HackathonLeaderboard() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+                  <label htmlFor="lb-project-name" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                     Project Name *
                   </label>
                   <input
+                    id="lb-project-name"
+                    name="projectName"
                     type="text"
                     required
                     value={projectName}
@@ -430,10 +432,12 @@ export default function HackathonLeaderboard() {
                 </div>
 
                 <div>
-                  <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+                  <label htmlFor="lb-team-name" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                     Team Name *
                   </label>
                   <input
+                    id="lb-team-name"
+                    name="teamName"
                     type="text"
                     required
                     value={teamName}
@@ -446,10 +450,12 @@ export default function HackathonLeaderboard() {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+                  <label htmlFor="lb-software-track" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                     Software Track *
                   </label>
                   <select
+                    id="lb-software-track"
+                    name="softwareTrack"
                     value={track}
                     onChange={(e) => setTrack(e.target.value as HackathonTrack)}
                     className="ag-input-metallic w-full rounded-xl px-4 py-2.5 text-sm"
@@ -470,10 +476,12 @@ export default function HackathonLeaderboard() {
                 </div>
 
                 <div>
-                  <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+                  <label htmlFor="lb-team-builders" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                     Team Builders (Comma-separated) *
                   </label>
                   <input
+                    id="lb-team-builders"
+                    name="builders"
                     type="text"
                     required
                     value={buildersInput}
@@ -485,10 +493,12 @@ export default function HackathonLeaderboard() {
               </div>
 
               <div>
-                <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+                <label htmlFor="lb-architecture-pitch" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                   Architecture Pitch / Tagline *
                 </label>
                 <textarea
+                  id="lb-architecture-pitch"
+                  name="tagline"
                   rows={3}
                   required
                   value={tagline}
@@ -500,10 +510,12 @@ export default function HackathonLeaderboard() {
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
-                  <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+                  <label htmlFor="lb-tech-stack" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                     Tech Stack Tags *
                   </label>
                   <input
+                    id="lb-tech-stack"
+                    name="techStack"
                     type="text"
                     required
                     value={techStackInput}
@@ -514,10 +526,12 @@ export default function HackathonLeaderboard() {
                 </div>
 
                 <div>
-                  <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+                  <label htmlFor="lb-github-url" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                     GitHub Repository URL *
                   </label>
                   <input
+                    id="lb-github-url"
+                    name="githubUrl"
                     type="url"
                     required
                     value={githubUrl}
@@ -528,10 +542,12 @@ export default function HackathonLeaderboard() {
                 </div>
 
                 <div>
-                  <label className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
+                  <label htmlFor="lb-demo-url" className="block font-mono text-xs uppercase text-[#80D8FF] mb-1.5">
                     Live Deployment URL *
                   </label>
                   <input
+                    id="lb-demo-url"
+                    name="demoUrl"
                     type="url"
                     required
                     value={demoUrl}

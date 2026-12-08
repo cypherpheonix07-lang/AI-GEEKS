@@ -53,7 +53,7 @@ export function ScrollProgress() {
           style={{
             transform: "scaleX(0)",
             background:
-              "linear-gradient(90deg, var(--blue), var(--red) 34%, var(--yellow) 67%, var(--green))",
+              "linear-gradient(90deg, #163B63, #2B6CB0 35%, #4DA8DA 70%, #80D8FF)",
           }}
         />
       </div>

@@ -22,7 +22,7 @@ export default function EventsPage() {
           <div className="inline-flex items-center gap-2 rounded-full bg-[#091B32]/80 px-4 py-1.5 text-xs font-mono uppercase tracking-widest text-[#80D8FF] backdrop-blur-md">
             <Calendar className="h-3.5 w-3.5 text-[#80D8FF]" />
             <span>
-              EVENT DIRECTORY &amp; DEVFEST ARENA · {SITE_CONFIG.name}
+              EVENT DIRECTORY &amp; HACKATHON ARENA · {SITE_CONFIG.name}
             </span>
           </div>
 
@@ -31,7 +31,7 @@ export default function EventsPage() {
           </h1>
           <p className="mt-4 max-w-2xl text-base md:text-lg text-slate-300 leading-relaxed">
             Explore upcoming and past {SITE_CONFIG.name} meetups, hands-on
-            builder labs, customized DevFest badges, official DevFest schedules, and live 24-hour pure-software hackathon standings.
+            builder labs, custom AI GEEKS badges, official summit schedules, and live 24-hour pure-software hackathon standings.
           </p>
         </div>
 
@@ -41,7 +41,7 @@ export default function EventsPage() {
             className="ag-btn-secondary inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold"
           >
             <Layers className="h-4 w-4 text-[#80D8FF]" />
-            <span>DevFest Schedule</span>
+            <span>Event Schedule</span>
           </a>
           <a
             href="#badge-studio"

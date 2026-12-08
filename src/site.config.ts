@@ -258,11 +258,11 @@ export const siteConfig = {
 
   social: {
     x: "/socials#x",
-    linkedin: "/socials#linkedin",
-    instagram: "/socials#instagram",
-    youtube: "/socials#youtube",
+    linkedin: "https://www.linkedin.com/company/ai-geeks-chennai/",
+    instagram: "https://www.instagram.com/ai_geeks_chennai/",
+    youtube: "https://www.youtube.com/@ChennaiAIGeeks",
     github: "/socials#github",
-    discord: "/socials#discord",
+    discord: "https://discord.gg/wKj9yvRuR",
   },
 
   contact: {
